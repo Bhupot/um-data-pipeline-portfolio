@@ -1,0 +1,7 @@
+profiles.yml
+target/
+dbt_packages/
+logs/
+.venv/
+dbt-env/
+.DS_Store

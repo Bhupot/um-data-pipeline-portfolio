@@ -1,0 +1,11 @@
+version: 2
+sources:
+  - name: raw
+    database: ANALYTICS
+    schema: PUBLIC
+    tables:
+      - name: fact_um_authorization
+      - name: dim_member
+      - name: dim_provider
+      - name: dim_review_type
+      - name: dim_date
